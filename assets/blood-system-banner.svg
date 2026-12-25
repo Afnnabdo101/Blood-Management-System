@@ -35,9 +35,10 @@
     <text x="60" y="18" fill="#9feaf0" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">HEALTHCARE • CONNECTIVITY • IMPACT</text>
     <text x="0" y="104" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="800">BLOOD MANAGEMENT</text>
     <text x="0" y="154" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="800">&amp; EXCHANGE SYSTEM</text>
-    <rect x="0" y="180" width="76" height="4" rx="2" fill="url(#red)"/>
-    <text x="0" y="224" fill="#c6d9eb" font-family="Arial,sans-serif" font-size="20">Connecting hospitals. Coordinating blood supply.</text>
-    <text x="0" y="255" fill="#c6d9eb" font-family="Arial,sans-serif" font-size="20">Supporting faster, smarter coordination.</text>
+    <text x="0" y="184" fill="#ffb5c3" font-family="Arial,sans-serif" font-size="25" font-weight="700">قطرة الحياة</text>
+    <rect x="0" y="196" width="76" height="4" rx="2" fill="url(#red)"/>
+    <text x="0" y="235" fill="#c6d9eb" font-family="Arial,sans-serif" font-size="20">Connecting hospitals. Coordinating blood supply.</text>
+    <text x="0" y="265" fill="#c6d9eb" font-family="Arial,sans-serif" font-size="20">Supporting faster, smarter coordination.</text>
     <g transform="translate(0 292)">
       <rect width="160" height="34" rx="17" fill="#ff496b" fill-opacity=".17" stroke="#ff7187" stroke-opacity=".7"/>
       <circle cx="17" cy="17" r="5" fill="#ff7187" class="pulse"/>
