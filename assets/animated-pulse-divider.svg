@@ -6,10 +6,10 @@
  <filter id="g" x="-30%" y="-150%" width="160%" height="400%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <style>
- .trace{stroke-dasharray:18 12;animation:flow 5s linear infinite}
- .spark{animation:travel 4s ease-in-out infinite}
- .spark.s2{animation-delay:-1.3s}.spark.s3{animation-delay:-2.7s}
- .beat{transform-origin:500px 32px;animation:beat 1.8s ease-in-out infinite}
+ .trace{stroke-dasharray:18 12;animation:flow 12s linear infinite}
+ .spark{animation:travel 10s ease-in-out infinite}
+ .spark.s2{animation-delay:-3.3s}.spark.s3{animation-delay:-6.7s}
+ .beat{transform-origin:500px 32px;animation:beat 4.5s ease-in-out infinite}
  @keyframes flow{to{stroke-dashoffset:-120}}
  @keyframes travel{0%{transform:translateX(-390px);opacity:0}15%,80%{opacity:1}100%{transform:translateX(390px);opacity:0}}
  @keyframes beat{0%,88%,100%{opacity:.72}92%{opacity:1}}
@@ -19,5 +19,5 @@
 <path d="M12 32H405l18-9 16 18 20-34 25 48 24-23h477" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="1" stroke-dasharray="3 11" class="trace"/>
 <g fill="#ff7187" filter="url(#g)"><circle class="spark" cx="500" cy="32" r="3.2"/><circle class="spark s2" cx="500" cy="32" r="2.4"/></g>
 <circle class="spark s3" cx="500" cy="32" r="2.8" fill="#6ce8ed" filter="url(#g)"/>
-<circle cx="500" cy="32" r="5" fill="none" stroke="#ff7187" stroke-opacity=".5"><animate attributeName="r" values="4;15;4" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".65;0;.65" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="500" cy="32" r="5" fill="none" stroke="#ff7187" stroke-opacity=".5"><animate attributeName="r" values="4;15;4" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".65;0;.65" dur="6s" repeatCount="indefinite"/></circle>
 </svg>
