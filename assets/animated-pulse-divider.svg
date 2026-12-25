@@ -7,17 +7,17 @@
 </defs>
 <style>
  .trace{stroke-dasharray:18 12;animation:flow 12s linear infinite}
- .spark{animation:travel 10s ease-in-out infinite}
- .spark.s2{animation-delay:-3.3s}.spark.s3{animation-delay:-6.7s}
  .beat{transform-origin:500px 32px;animation:beat 4.5s ease-in-out infinite}
  @keyframes flow{to{stroke-dashoffset:-120}}
- @keyframes travel{0%{transform:translateX(-390px);opacity:0}15%,80%{opacity:1}100%{transform:translateX(390px);opacity:0}}
  @keyframes beat{0%,88%,100%{opacity:.72}92%{opacity:1}}
  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<path d="M12 32H405l18-9 16 18 20-34 25 48 24-23h477" fill="none" stroke="url(#line)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9" filter="url(#g)" class="beat"/>
+<path id="pulsePath" d="M12 32H405l18-9 16 18 20-34 25 48 24-23h477" fill="none" stroke="url(#line)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9" filter="url(#g)" class="beat"/>
 <path d="M12 32H405l18-9 16 18 20-34 25 48 24-23h477" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="1" stroke-dasharray="3 11" class="trace"/>
-<g fill="#ff7187" filter="url(#g)"><circle class="spark" cx="500" cy="32" r="3.2"/><circle class="spark s2" cx="500" cy="32" r="2.4"/></g>
-<circle class="spark s3" cx="500" cy="32" r="2.8" fill="#6ce8ed" filter="url(#g)"/>
+<g fill="#ff7187" filter="url(#g)">
+ <circle r="3.2"><animateMotion dur="9s" repeatCount="indefinite"><mpath href="#pulsePath"/></animateMotion></circle>
+ <circle r="2.4"><animateMotion dur="9s" begin="-3s" repeatCount="indefinite"><mpath href="#pulsePath"/></animateMotion></circle>
+ <circle r="2.8" fill="#6ce8ed"><animateMotion dur="9s" begin="-6s" repeatCount="indefinite"><mpath href="#pulsePath"/></animateMotion></circle>
+</g>
 <circle cx="500" cy="32" r="5" fill="none" stroke="#ff7187" stroke-opacity=".5"><animate attributeName="r" values="4;15;4" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".65;0;.65" dur="6s" repeatCount="indefinite"/></circle>
 </svg>
