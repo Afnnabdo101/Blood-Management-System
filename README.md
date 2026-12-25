@@ -11,6 +11,7 @@
 
 # 🩸 نظام إدارة وتبادل وحدات الدم
 ### Blood Management & Exchange System
+### 🩸 قطرة الحياة | Life Drop
 
 **منصة لتنظيم مخزون الدم وتنسيق طلبات التبادل بين المستشفيات وبنوك الدم والمتبرعين.**
 
@@ -206,7 +207,7 @@ Blood-Management-System/
 
 <div align="center">
 
-### 💖 كل وحدة دم قد تصنع فرقاً
+### 🩸 قطرة الحياة — كل وحدة دم قد تصنع فرقاً
 
 **Built with care • Designed to connect • Always evolving**
 
