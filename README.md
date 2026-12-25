@@ -45,7 +45,9 @@
 > 🚧 **حالة المشروع: قيد التطوير المستمر (Work in Progress).**  
 > يتم بناء النظام وتطوير وظائفه وتوثيقه على مراحل، وستتم إضافة التحديثات تباعاً.
 
+<div align="center">
 <img src="assets/animated-pulse-divider.svg" alt="" width="70%" />
+</div>
 
 ## 🎯 أهداف النظام
 
@@ -58,7 +60,9 @@
 | 👥 إدارة المتبرعين | تنظيم ملفات المتبرعين وبيانات التواصل |
 | 📊 التقارير | عرض مؤشرات وتقارير تساعد على متابعة العمليات |
 
+<div align="center">
 <img src="assets/animated-pulse-divider.svg" alt="" width="70%" />
+</div>
 
 ## ✨ المميزات المخططة
 
@@ -112,7 +116,9 @@
 </tr>
 </table>
 
+<div align="center">
 <img src="assets/animated-pulse-divider.svg" alt="" width="70%" />
+</div>
 
 ## 🧰 التقنيات
 
@@ -129,7 +135,9 @@
 
 </div>
 
+<div align="center">
 <img src="assets/animated-pulse-divider.svg" alt="" width="70%" />
+</div>
 
 ## 🏗️ معمارية النظام
 
@@ -175,7 +183,9 @@ Blood-Management-System/
 
 > بعض المجلدات والملفات أعلاه تمثل التنظيم المستهدف، وسيتم إضافتها مع تقدم التطوير.
 
+<div align="center">
 <img src="assets/animated-pulse-divider.svg" alt="" width="70%" />
+</div>
 
 ## 🗺️ خارطة الطريق
 
@@ -190,7 +200,9 @@ Blood-Management-System/
 - [ ] تطوير المخزون وطلبات التبادل
 - [ ] إعداد تقارير RDLC والاختبارات
 
+<div align="center">
 <img src="assets/animated-pulse-divider.svg" alt="" width="70%" />
+</div>
 
 ## 🛡️ السلامة والخصوصية
 
@@ -199,7 +211,9 @@ Blood-Management-System/
 - نتائج البحث عن وحدات الدم لا تعني صلاحيتها تلقائياً لمريض معين؛ يجب إجراء الفحوصات واختبارات التوافق بواسطة المختصين.
 - النظام أداة تنظيم وإدارة معلومات، ولا يستبدل القرار الطبي أو إجراءات بنك الدم المعتمدة.
 
+<div align="center">
 <img src="assets/animated-pulse-divider.svg" alt="" width="70%" />
+</div>
 
 ## 🤝 المساهمة والتواصل
 
