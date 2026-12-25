@@ -35,6 +35,10 @@
 
 ## 🌟 نظرة عامة
 
+<div align="center">
+<img src="assets/healthcare-network.svg" alt="Animated connected hospitals and donors illustration" width="100%" />
+</div>
+
 تخيّل أن مستشفى يحتاج إلى وحدات دم بشكل عاجل، بينما تتوفر وحدات مناسبة لدى مستشفى آخر. يهدف هذا النظام إلى جعل عملية **البحث والتنسيق وإدارة الطلبات** أكثر وضوحاً وتنظيماً من خلال منصة مركزية تربط الجهات الصحية المسجلة.
 
 > 🚧 **حالة المشروع: قيد التطوير المستمر (Work in Progress).**  
@@ -56,6 +60,10 @@
 <img src="assets/animated-pulse-divider.svg" alt="" width="100%" />
 
 ## ✨ المميزات المخططة
+
+<div align="center">
+<img src="assets/inventory-dashboard-concept.svg" alt="Animated illustrative blood inventory dashboard" width="100%" />
+</div>
 
 <table>
 <tr>
@@ -124,6 +132,10 @@
 
 ## 🏗️ معمارية النظام
 
+<div align="center">
+<img src="assets/exchange-workflow.svg" alt="Animated blood exchange workflow illustration" width="100%" />
+</div>
+
 يعتمد التصميم المستهدف على معمارية ثلاثية الطبقات لفصل واجهة المستخدم عن منطق الأعمال والوصول إلى البيانات.
 
 ```mermaid
@@ -143,7 +155,11 @@ Blood-Management-System/
 │
 ├── 📄 README.md
 ├── 🖼️ assets/
-│   └── blood-system-banner.svg
+│   ├── blood-system-banner.svg
+│   ├── animated-pulse-divider.svg
+│   ├── healthcare-network.svg
+│   ├── inventory-dashboard-concept.svg
+│   └── exchange-workflow.svg
 │
 ├── 📚 docs/
 │   ├── PROJECT_OVERVIEW.md
