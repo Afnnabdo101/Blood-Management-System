@@ -132,21 +132,13 @@
 
 ## 🏗️ معمارية النظام
 
-<div align="center">
-<img src="assets/exchange-workflow.svg" alt="Animated blood exchange workflow illustration" width="100%" />
-</div>
-
 يعتمد التصميم المستهدف على معمارية ثلاثية الطبقات لفصل واجهة المستخدم عن منطق الأعمال والوصول إلى البيانات.
 
-```mermaid
-flowchart TB
-    U["👤 المستخدم"] --> P["🖥️ Presentation Layer<br/>Windows Forms"]
-    P --> B["⚙️ Business Logic Layer<br/>Validation & Rules"]
-    B --> D["🗄️ Data Access Layer<br/>ADO.NET"]
-    D --> DB[("SQL Server Database")]
-    B -. "نتائج العمليات" .-> P
-    DB -. "البيانات" .-> D
-```
+<div align="center">
+<img src="assets/animated-three-tier-architecture.svg" alt="Animated Three-Tier Architecture showing Windows Forms, Business Logic, ADO.NET and SQL Server with moving data packets" width="100%" />
+</div>
+
+**تدفق البيانات:** المستخدم يتعامل مع واجهة Windows Forms، ثم تُعالج العمليات داخل طبقة منطق الأعمال، وبعدها تتواصل طبقة الوصول إلى البيانات مع SQL Server باستخدام ADO.NET. تعود النتائج عبر الطبقات إلى الواجهة.
 
 ### 📁 تنظيم المستودع
 
