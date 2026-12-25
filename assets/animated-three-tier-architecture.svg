@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" role="img" aria-labelledby="title desc">
+<title id="title">Animated Three-Tier System Architecture</title>
+<desc id="desc">Animated architecture diagram showing Windows Forms presentation, business logic, ADO.NET data access and SQL Server, with glowing data packets moving between layers.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08172a"/><stop offset="1" stop-color="#172d48"/></linearGradient>
+ <linearGradient id="cyan" x1="0" x2="1"><stop stop-color="#58dce8"/><stop offset="1" stop-color="#4c91ff"/></linearGradient>
+ <linearGradient id="red" x1="0" x2="1"><stop stop-color="#ff7187"/><stop offset="1" stop-color="#c82050"/></linearGradient>
+ <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+ text{font-family:Arial,sans-serif}
+ .layer{transition:transform .25s,filter .25s;transform-box:fill-box;transform-origin:center}
+ .layer:hover{filter:drop-shadow(0 0 14px #65e5ef);transform:scale(1.025)}
+ .flow{stroke-dasharray:10 12;animation:dash 2.8s linear infinite}
+ .packet{filter:url(#glow);animation:down 3.8s linear infinite}
+ .packet.p2{animation-delay:-1.25s}.packet.p3{animation-delay:-2.5s}
+ .return{animation:up 3.8s linear infinite;animation-delay:-1.8s}
+ .status{animation:blink 1.8s ease-in-out infinite}
+ .dbwave{animation:wave 2.4s ease-in-out infinite;transform-origin:center}
+ @keyframes dash{to{stroke-dashoffset:-88}}
+ @keyframes down{0%{transform:translateY(0);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translateY(350px);opacity:0}}
+ @keyframes up{0%{transform:translateY(0);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translateY(-350px);opacity:0}}
+ @keyframes blink{0%,100%{opacity:.45}50%{opacity:1}}
+ @keyframes wave{0%,100%{transform:scaleX(.92)}50%{transform:scaleX(1.04)}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<rect width="1100" height="560" rx="26" fill="url(#bg)"/>
+<g opacity=".16" stroke="#8bd8ed"><path d="M0 70H1100M0 140H1100M0 210H1100M0 280H1100M0 350H1100M0 420H1100M0 490H1100"/><path d="M70 0V560M140 0V560M210 0V560M280 0V560M350 0V560M420 0V560M490 0V560M560 0V560M630 0V560M700 0V560M770 0V560M840 0V560M910 0V560M980 0V560M1050 0V560"/></g>
+<text x="550" y="46" fill="#fff" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="2">THREE-TIER ARCHITECTURE</text>
+<text x="550" y="72" fill="#9bbbd0" font-size="13" text-anchor="middle" letter-spacing="1.5">SEPARATION OF UI • BUSINESS RULES • DATA ACCESS</text>
+<!-- user -->
+<g class="layer">
+ <rect x="440" y="91" width="220" height="58" rx="15" fill="#203c57" stroke="#91b9d1" stroke-width="1.5"/>
+ <circle cx="472" cy="120" r="13" fill="#315c7c"/><circle cx="472" cy="115" r="4" fill="#d9f4ff"/><path d="M464 127c1-8 15-8 16 0" fill="none" stroke="#d9f4ff" stroke-width="2"/>
+ <text x="565" y="116" fill="#fff" font-size="15" text-anchor="middle" font-weight="700">USER</text><text x="565" y="134" fill="#b9d6e8" font-size="11" text-anchor="middle">Hospital / Admin / Donor</text>
+</g>
+<path d="M550 149V176" stroke="url(#cyan)" stroke-width="3" class="flow"/>
+<circle cx="550" cy="154" r="4" fill="#69e8ef" class="packet"/>
+<!-- presentation -->
+<g class="layer">
+ <rect x="250" y="180" width="600" height="82" rx="18" fill="#153d59" stroke="#64dce9" stroke-width="2"/>
+ <rect x="270" y="198" width="46" height="46" rx="12" fill="#1e6680"/>
+ <path d="M280 208h26v25h-26zM285 214h16M285 220h16M285 226h10" stroke="#d8fbff" stroke-width="2" fill="none" stroke-linecap="round"/>
+ <text x="550" y="211" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">PRESENTATION LAYER</text>
+ <text x="550" y="237" fill="#b8eaf0" font-size="14" text-anchor="middle">C# • Windows Forms • User Interface</text>
+ <circle class="status" cx="818" cy="201" r="5" fill="#65e8c1"/>
+</g>
+<path d="M550 262V296" stroke="url(#cyan)" stroke-width="3" class="flow"/>
+<circle cx="550" cy="265" r="4" fill="#ff7187" class="packet p2"/>
+<circle cx="550" cy="265" r="3" fill="#69e8ef" class="return"/>
+<!-- business -->
+<g class="layer">
+ <rect x="250" y="300" width="600" height="82" rx="18" fill="#38243d" stroke="#ff7187" stroke-width="2"/>
+ <rect x="270" y="318" width="46" height="46" rx="12" fill="#74334d"/>
+ <path d="M293 325l13 7v10c0 8-7 12-13 15-6-3-13-7-13-15v-10z" fill="none" stroke="#ffe0e7" stroke-width="2"/>
+ <path d="m287 344 5 5 9-11" fill="none" stroke="#ffe0e7" stroke-width="2" stroke-linecap="round"/>
+ <text x="550" y="331" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">BUSINESS LOGIC LAYER</text>
+ <text x="550" y="357" fill="#ffd1dc" font-size="14" text-anchor="middle">Validation • Rules • Processing</text>
+ <circle class="status" cx="818" cy="321" r="5" fill="#65e8c1"/>
+</g>
+<path d="M550 382V416" stroke="url(#cyan)" stroke-width="3" class="flow"/>
+<circle cx="550" cy="385" r="4" fill="#69e8ef" class="packet p3"/>
+<circle cx="550" cy="385" r="3" fill="#ff7187" class="return"/>
+<!-- data access -->
+<g class="layer">
+ <rect x="250" y="420" width="600" height="68" rx="18" fill="#173c4b" stroke="#66dce8" stroke-width="2"/>
+ <rect x="270" y="432" width="46" height="44" rx="11" fill="#246174"/>
+ <path d="M280 441c0-7 26-7 26 0v22c0 7-26 7-26 0zM280 441c0 7 26 7 26 0M280 452c0 7 26 7 26 0" fill="none" stroke="#d8fbff" stroke-width="2"/>
+ <text x="550" y="448" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">DATA ACCESS LAYER</text>
+ <text x="550" y="472" fill="#b8eaf0" font-size="14" text-anchor="middle">ADO.NET • Queries • Repositories</text>
+ <circle class="status" cx="818" cy="440" r="5" fill="#65e8c1"/>
+</g>
+<path d="M550 488V510" stroke="url(#red)" stroke-width="3" class="flow"/>
+<!-- database -->
+<g class="layer">
+ <ellipse cx="550" cy="514" rx="95" ry="17" fill="#8d294b" stroke="#ff8aa0" stroke-width="2"/>
+ <path d="M455 514v20c0 10 43 18 95 18s95-8 95-18v-20" fill="#57243e" stroke="#ff8aa0" stroke-width="2"/>
+ <ellipse cx="550" cy="534" rx="95" ry="17" fill="#57243e" stroke="#ff8aa0" stroke-width="2"/>
+ <path d="M475 514v20M625 514v20" stroke="#ff9caf" opacity=".5" stroke-width="2" class="dbwave"/>
+ <text x="550" y="531" fill="#fff" font-size="15" font-weight="700" text-anchor="middle">SQL SERVER</text>
+</g>
+<text x="44" y="220" fill="#83dce7" font-size="11" letter-spacing="1.5">UI</text><text x="44" y="340" fill="#ff9caf" font-size="11" letter-spacing="1.5">LOGIC</text><text x="44" y="458" fill="#83dce7" font-size="11" letter-spacing="1.5">DATA</text>
+<text x="1050" y="548" text-anchor="end" fill="#8eacc2" font-size="10" letter-spacing="1.5">ANIMATED DATA FLOW • HOVER THE LAYERS</text>
+</svg>
